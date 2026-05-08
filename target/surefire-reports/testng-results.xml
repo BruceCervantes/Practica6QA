@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="16" passed="13" failed="1" skipped="2">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-07T22:58:57 PDT" name="Practica6_Suite" finished-at="2026-05-07T23:01:03 PDT" duration-ms="125818">
+    <groups>
+    </groups>
+    <test started-at="2026-05-07T22:58:57 PDT" name="Casos Positivos" finished-at="2026-05-07T22:59:40 PDT" duration-ms="42988">
+      <class name="tests.CasosPositivosTest">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:58:57 PDT" name="initDriver" finished-at="2026-05-07T22:59:00 PDT" duration-ms="2258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="iniciarSesion()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:00 PDT" name="iniciarSesion" finished-at="2026-05-07T22:59:09 PDT" duration-ms="9099" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iniciarSesion -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:09 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T22:59:12 PDT" duration-ms="3283" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc01_loginExitosoRedirigeDashboard()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:12 PDT" name="tc01_loginExitosoRedirigeDashboard" description="TC-01: Login exitoso redirige al Dashboard con breadcrumb visible" finished-at="2026-05-07T22:59:12 PDT" duration-ms="43" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc01_loginExitosoRedirigeDashboard -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:12 PDT" name="volverAlDashboard" finished-at="2026-05-07T22:59:16 PDT" duration-ms="4187" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:16 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T22:59:20 PDT" duration-ms="3771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc02_busquedaSinFiltroRetornaEmpleados()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:20 PDT" name="tc02_busquedaSinFiltroRetornaEmpleados" description="TC-02: Búsqueda sin filtros retorna empleados en PIM" finished-at="2026-05-07T22:59:28 PDT" duration-ms="8160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_busquedaSinFiltroRetornaEmpleados -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:28 PDT" name="volverAlDashboard" finished-at="2026-05-07T22:59:30 PDT" duration-ms="1846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:30 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T22:59:32 PDT" duration-ms="2150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc03_filtroPorEstadoLaboralRetornaResultados()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:32 PDT" name="tc03_filtroPorEstadoLaboralRetornaResultados" description="TC-03: Filtro por Employment Status retorna resultados en PIM" finished-at="2026-05-07T22:59:35 PDT" duration-ms="2923" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc03_filtroPorEstadoLaboralRetornaResultados -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:35 PDT" name="volverAlDashboard" finished-at="2026-05-07T22:59:36 PDT" duration-ms="908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:36 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T22:59:37 PDT" duration-ms="1169" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc04_listaUsuariosAdminCargaCorrectamente()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:37 PDT" name="tc04_listaUsuariosAdminCargaCorrectamente" description="TC-04: Módulo Admin carga la tabla de usuarios correctamente" finished-at="2026-05-07T22:59:39 PDT" duration-ms="1849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc04_listaUsuariosAdminCargaCorrectamente -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:39 PDT" name="volverAlDashboard" finished-at="2026-05-07T22:59:40 PDT" duration-ms="900" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CasosPositivosTest@3c419631]" started-at="2026-05-07T22:59:40 PDT" name="tearDown" finished-at="2026-05-07T22:59:40 PDT" duration-ms="357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CasosPositivosTest -->
+    </test> <!-- Casos Positivos -->
+    <test started-at="2026-05-07T22:59:40 PDT" name="Casos Negativos" finished-at="2026-05-07T22:59:51 PDT" duration-ms="10430">
+      <class name="tests.CasosNegativosTest">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:40 PDT" name="initDriver" finished-at="2026-05-07T22:59:41 PDT" duration-ms="1088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="irAPaginaLogin()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:41 PDT" name="irAPaginaLogin" finished-at="2026-05-07T22:59:44 PDT" duration-ms="2667" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- irAPaginaLogin -->
+        <test-method signature="tc05_loginContrasenaIncorrectaMuestraError()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:44 PDT" name="tc05_loginContrasenaIncorrectaMuestraError" description="TC-05: Contraseña incorrecta muestra &#039;Invalid credentials&#039;" finished-at="2026-05-07T22:59:46 PDT" duration-ms="1867" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc05_loginContrasenaIncorrectaMuestraError -->
+        <test-method is-config="true" signature="limpiarEstado()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:46 PDT" name="limpiarEstado" finished-at="2026-05-07T22:59:46 PDT" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- limpiarEstado -->
+        <test-method is-config="true" signature="irAPaginaLogin()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:46 PDT" name="irAPaginaLogin" finished-at="2026-05-07T22:59:47 PDT" duration-ms="929" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- irAPaginaLogin -->
+        <test-method signature="tc06_loginUsuarioInexistenteMuestraError()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:47 PDT" name="tc06_loginUsuarioInexistenteMuestraError" description="TC-06: Usuario inexistente muestra &#039;Invalid credentials&#039;" finished-at="2026-05-07T22:59:48 PDT" duration-ms="1567" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc06_loginUsuarioInexistenteMuestraError -->
+        <test-method is-config="true" signature="limpiarEstado()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:48 PDT" name="limpiarEstado" finished-at="2026-05-07T22:59:48 PDT" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- limpiarEstado -->
+        <test-method is-config="true" signature="irAPaginaLogin()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:48 PDT" name="irAPaginaLogin" finished-at="2026-05-07T22:59:49 PDT" duration-ms="885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- irAPaginaLogin -->
+        <test-method signature="tc07_loginCamposVaciosMuestraDosMensajesRequerido()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:49 PDT" name="tc07_loginCamposVaciosMuestraDosMensajesRequerido" description="TC-07: Campos vacíos muestran dos mensajes &#039;Required&#039;" finished-at="2026-05-07T22:59:49 PDT" duration-ms="107" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc07_loginCamposVaciosMuestraDosMensajesRequerido -->
+        <test-method is-config="true" signature="limpiarEstado()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:49 PDT" name="limpiarEstado" finished-at="2026-05-07T22:59:49 PDT" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- limpiarEstado -->
+        <test-method is-config="true" signature="irAPaginaLogin()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:49 PDT" name="irAPaginaLogin" finished-at="2026-05-07T22:59:50 PDT" duration-ms="904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- irAPaginaLogin -->
+        <test-method signature="tc08_loginSoloConUsuarioRequiereContrasena()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:50 PDT" name="tc08_loginSoloConUsuarioRequiereContrasena" description="TC-08: Solo username sin password muestra &#039;Required&#039; en contraseña" finished-at="2026-05-07T22:59:50 PDT" duration-ms="120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc08_loginSoloConUsuarioRequiereContrasena -->
+        <test-method is-config="true" signature="limpiarEstado()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:50 PDT" name="limpiarEstado" finished-at="2026-05-07T22:59:50 PDT" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- limpiarEstado -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.CasosNegativosTest@72f926e6]" started-at="2026-05-07T22:59:50 PDT" name="tearDown" finished-at="2026-05-07T22:59:51 PDT" duration-ms="247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.CasosNegativosTest -->
+    </test> <!-- Casos Negativos -->
+    <test started-at="2026-05-07T22:59:51 PDT" name="Validacion de Interfaz" finished-at="2026-05-07T23:00:44 PDT" duration-ms="52935">
+      <class name="tests.ValidacionInterfazTest">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T22:59:51 PDT" name="initDriver" finished-at="2026-05-07T22:59:52 PDT" duration-ms="966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="iniciarSesion()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T22:59:52 PDT" name="iniciarSesion" finished-at="2026-05-07T22:59:56 PDT" duration-ms="4408" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iniciarSesion -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T22:59:56 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T22:59:58 PDT" duration-ms="1701" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc09_dashboardMuestraMenuLateralYBreadcrumb()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T22:59:58 PDT" name="tc09_dashboardMuestraMenuLateralYBreadcrumb" description="TC-09: El Dashboard muestra el menú lateral y el breadcrumb" finished-at="2026-05-07T22:59:58 PDT" duration-ms="46" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc09_dashboardMuestraMenuLateralYBreadcrumb -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T22:59:58 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:00 PDT" duration-ms="1746" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:00 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:01 PDT" duration-ms="1245" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc10_pimMuestraEncabezadosDeTablaCorrectamente()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:01 PDT" name="tc10_pimMuestraEncabezadosDeTablaCorrectamente" description="TC-10: El módulo PIM muestra encabezados de tabla con al menos 4 columnas" finished-at="2026-05-07T23:00:18 PDT" duration-ms="16751" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of element located by By.xpath: //div[@role='columnheader'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.xpath: //div[@role='columnheader'] (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at tests.BaseTest.waitFor(BaseTest.java:70)
+at tests.ValidacionInterfazTest.tc10_pimMuestraEncabezadosDeTablaCorrectamente(ValidacionInterfazTest.java:70)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc10_pimMuestraEncabezadosDeTablaCorrectamente -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:18 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:34 PDT" duration-ms="16130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:34 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:44 PDT" duration-ms="9926" status="FAIL">
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+at org.openqa.selenium.remote.RemoteWebDriver.getCurrentUrl(RemoteWebDriver.java:312)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:124)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:119)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at tests.BaseTest.waitForUrlContains(BaseTest.java:82)
+at tests.BaseTest.irAlDashboard(BaseTest.java:103)
+at tests.ValidacionInterfazTest.volverAlDashboardAntesDeCadaTest(ValidacionInterfazTest.java:48)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc11_formularioBusquedaPimTieneCamposVisibles()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="tc11_formularioBusquedaPimTieneCamposVisibles" description="TC-11: El formulario de búsqueda PIM tiene campos Employee Name, Employee Id y botón Search visibles" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+at org.openqa.selenium.remote.RemoteWebDriver.getCurrentUrl(RemoteWebDriver.java:312)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:124)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:119)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at tests.BaseTest.waitForUrlContains(BaseTest.java:82)
+at tests.BaseTest.irAlDashboard(BaseTest.java:103)
+at tests.ValidacionInterfazTest.volverAlDashboardAntesDeCadaTest(ValidacionInterfazTest.java:48)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc11_formularioBusquedaPimTieneCamposVisibles -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method signature="tc12_recruitmentMuestraTablaConEncabezados()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="tc12_recruitmentMuestraTablaConEncabezados" description="TC-12: El módulo Recruitment muestra tabla de candidatos y botón Search" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.NoSuchSessionException">
+            <message>
+              <![CDATA[invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.NoSuchSessionException: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.138)
+Build info: version: '4.21.0', revision: '79ed462ef4'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '25'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [62ebfbf85c527a2b45e768f2401152c8, getCurrentUrl {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.138, chrome: {chromedriverVersion: 147.0.7727.117 (474cc805edd..., userDataDir: C:\Users\cerva\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:17498}, goog:processID: 1760, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:17498/devtoo..., se:cdpVersion: 147.0.7727.138, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 62ebfbf85c527a2b45e768f2401152c8
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:499)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:483)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:591)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:595)
+at org.openqa.selenium.remote.RemoteWebDriver.getCurrentUrl(RemoteWebDriver.java:312)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:124)
+at org.openqa.selenium.support.ui.ExpectedConditions$4.apply(ExpectedConditions.java:119)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+at tests.BaseTest.waitForUrlContains(BaseTest.java:82)
+at tests.BaseTest.irAlDashboard(BaseTest.java:103)
+at tests.ValidacionInterfazTest.volverAlDashboardAntesDeCadaTest(ValidacionInterfazTest.java:48)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.NoSuchSessionException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc12_recruitmentMuestraTablaConEncabezados -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ValidacionInterfazTest@7ed7259e]" started-at="2026-05-07T23:00:44 PDT" name="tearDown" finished-at="2026-05-07T23:00:44 PDT" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.ValidacionInterfazTest -->
+    </test> <!-- Validacion de Interfaz -->
+    <test started-at="2026-05-07T23:00:44 PDT" name="Navegacion" finished-at="2026-05-07T23:01:03 PDT" duration-ms="19409">
+      <class name="tests.NavegacionTest">
+        <test-method is-config="true" signature="initDriver()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:44 PDT" name="initDriver" finished-at="2026-05-07T23:00:45 PDT" duration-ms="1062" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initDriver -->
+        <test-method is-config="true" signature="iniciarSesion()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:45 PDT" name="iniciarSesion" finished-at="2026-05-07T23:00:49 PDT" duration-ms="4371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- iniciarSesion -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:49 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:50 PDT" duration-ms="1124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc13_navegarModuloAdmin()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:50 PDT" name="tc13_navegarModuloAdmin" description="TC-13: Clic en &#039;Admin&#039; redirige al módulo de administración" finished-at="2026-05-07T23:00:51 PDT" duration-ms="1090" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc13_navegarModuloAdmin -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:51 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:52 PDT" duration-ms="908" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:52 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:54 PDT" duration-ms="1375" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc14_navegarModuloPim()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:54 PDT" name="tc14_navegarModuloPim" description="TC-14: Clic en &#039;PIM&#039; redirige al módulo de información de personal" finished-at="2026-05-07T23:00:55 PDT" duration-ms="941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc14_navegarModuloPim -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:55 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:55 PDT" duration-ms="955" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:55 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:00:57 PDT" duration-ms="1265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc15_navegarModuloRecruitment()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:57 PDT" name="tc15_navegarModuloRecruitment" description="TC-15: Clic en &#039;Recruitment&#039; redirige al módulo de reclutamiento" finished-at="2026-05-07T23:00:58 PDT" duration-ms="1006" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc15_navegarModuloRecruitment -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:58 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:00:59 PDT" duration-ms="917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="volverAlDashboardAntesDeCadaTest()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:00:59 PDT" name="volverAlDashboardAntesDeCadaTest" finished-at="2026-05-07T23:01:00 PDT" duration-ms="1446" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboardAntesDeCadaTest -->
+        <test-method signature="tc16_navegarModuloLeave()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:01:00 PDT" name="tc16_navegarModuloLeave" description="TC-16: Clic en &#039;Leave&#039; redirige al módulo de gestión de ausencias" finished-at="2026-05-07T23:01:02 PDT" duration-ms="1698" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc16_navegarModuloLeave -->
+        <test-method is-config="true" signature="volverAlDashboard()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:01:02 PDT" name="volverAlDashboard" finished-at="2026-05-07T23:01:03 PDT" duration-ms="971" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- volverAlDashboard -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.NavegacionTest@130161f7]" started-at="2026-05-07T23:01:03 PDT" name="tearDown" finished-at="2026-05-07T23:01:03 PDT" duration-ms="270" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.NavegacionTest -->
+    </test> <!-- Navegacion -->
+  </suite> <!-- Practica6_Suite -->
+</testng-results>
